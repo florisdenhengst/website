@@ -5,6 +5,11 @@ draft: False
 ---
 
 ### 2026
+__den Hengst, Floris__ and Blin, Inès and Mohammadi, Majid and Shah, Syed Ihtesham and Younesian, Taranah,  
+"Hierarchical Conformal Classification"  
+*Advances in Neural Information Processing Systems*, Curran Associates, Inc. (2026)  
+[bib](/publications/neurips26.bib) [pdf](https://openreview.net/pdf?id=k9Vms7prG3) [url](/hierarchical-conformal-classification/)
+
 __den Hengst, Floris__ and Braz, Libio Goncalvez and Godin-Dubois, Kevin and Aydın, Hüseyin and Baraka, Kim and Oliehoek, Frans A. and Wang, Shihan,  
 "SHARPIE: A Robust Framework for Streamlining Human-AI Reinforcement Learning Experiments"  
 *European Workshop for Reinforcement Learning*, Lille (2026)  
