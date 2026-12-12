@@ -18,3 +18,8 @@ Besides all the learning on conformal prediction, search over graphs, combinator
 1. getting into a new topic and delivering something useful there takes a lot of grit.
 1. do not disregard your reviewers' concerns (note: this was mostly pre-LLM reviewing)
 1. hang in there, and try to take the viewpoint of continual learning
+
+*Update*
+NeurIPS Paris was a blast.
+
+![Picture of Floris presenting his poster at NeurIPS](/imgs/neurips_poster_picture.jpg)
