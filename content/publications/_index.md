@@ -10,6 +10,11 @@ __den Hengst, Floris__ and Blin, Inès and Mohammadi, Majid and Shah, Syed Ihtes
 *Advances in Neural Information Processing Systems*, Curran Associates, Inc. (2026)  
 [bib](/publications/neurips26.bib) [pdf](https://openreview.net/pdf?id=k9Vms7prG3) [url](/hierarchical-conformal-classification/)
 
+__den Hengst, Floris__ and Wang, Shihan and Vossen, Piek and Smit, Quirine T.S. and de Boer, Maaike H.T. and Willemsen, Bram and Asal, Ilke,  
+“Towards a Hybrid Diabetes Lifestyle Support Agent with a long term Memory”   
+*Proceedings of the Workshops at the Fifth International Conference on Hybrid Human-Artificial Intelligence (HHAI-WS 2026)*, CEUR Workshop Proceedings, 149-153 (2026)  
+[bib](/bib/denHengst2026hybrid.bib) [pdf](https://ceur-ws.org/Vol-4363/Hybridpaper2.pdf) [url](https://ceur-ws.org/Vol-4363/)
+
 __den Hengst, Floris__ and Braz, Libio Goncalvez and Godin-Dubois, Kevin and Aydın, Hüseyin and Baraka, Kim and Oliehoek, Frans A. and Wang, Shihan,  
 "SHARPIE: A Robust Framework for Streamlining Human-AI Reinforcement Learning Experiments"  
 *European Workshop for Reinforcement Learning*, Lille (2026)  
