@@ -15,13 +15,13 @@ explainability and safety of AI.
 For my PhD and postdoc, I did research in the [Quantitative Data
 Analytics](https://www.qda.cs.vu.nl) and [Learning &
 Reasoning](https://lr.cs.vu.nl/) groups of the Vrije Universiteit Amsterdam,  
-ING's [AI for FinTech Research](https://se.ewi.tudelft.nl/ai4fintech/), and the [Hybrid Intelligence Center].
+ING's [AI for FinTech Research](https://se.ewi.tudelft.nl/ai4fintech/), and the [Hybrid Intelligence Center](https://www.hybrid-intelligence-centre.nl/).
 I have hands-on experience as a software engineer and data scientist.
 
 * I am part of the [Hybrid Intelligence Center](https://www.hybrid-intelligence-centre.nl/)
 * I am a member of the [Network Institute](https://networkinstitute.org/)
 * I am a member of [Amsterdam AI](https://amsterdamai.com/en)
-* I am a member of the [Amsterdam Institute for Sport Science](Amsterdam Institute for Sport Sience)
+* I am a member of the [Amsterdam Institute for Sport Science](https://aiss.nl/)
 * I am (senior) PC member for various journals and conferences, including AAAI, ICML (2026 top-25%), NeurIPS, ICML, WWW, ECAI, ICAPS, ACL.
 
 ## Experience
